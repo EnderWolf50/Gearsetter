@@ -144,18 +144,18 @@ dce112524c	Gearsetter/GameData/EEquipSlotCategory.cs	6	preserve	-	Design			Suppr
 851bfd6245	Gearsetter/GameData/EEquipSlotCategory.cs	6	preserve	-	CA1027			SuppressMessage attribute
 2228e622c8	Gearsetter/GameData/EEquipSlotCategory.cs	6	preserve	-	Not Flags			SuppressMessage attribute
 0d44c5019d	Gearsetter/GameData/GameDataHolder.cs	31	preserve	-	Gearsetter.LootSources			
-c8ab50b757	Gearsetter/GameData/GameDataHolder.cs	153	translate	P1	Crit		暴擊	BaseParam:27 / Addon:3241:0 Critical Hit=暴擊
-c2e775d627	Gearsetter/GameData/GameDataHolder.cs	154	translate	P1	DH		直擊	Addon:3240:0 Direct Hit Rate=直擊
-f420d03fe9	Gearsetter/GameData/GameDataHolder.cs	155	translate	P1	Det		信念	BaseParam:44:1 Determination=信念
-44b2fc9d0c	Gearsetter/GameData/GameDataHolder.cs	156	translate	P1	SkS		技能速度	BaseParam:45:1 Skill Speed=技能速度
-c4f4a61c0d	Gearsetter/GameData/GameDataHolder.cs	157	translate	P1	SpS		詠唱速度	BaseParam:46:1 Spell Speed=詠唱速度
-3b1a11be45	Gearsetter/GameData/GameDataHolder.cs	158	translate	P1	Tenacity	Tenacity=堅韌#Addon:3245:0	堅韌	
+c8ab50b757	Gearsetter/GameData/GameDataHolder.cs	153	translate	P1	Crit		暴擊	wrapped at use: Gearsetter/Windows/EquipmentBrowserWindow.cs:154 BaseParam:27 / Addon:3241:0 Critical Hit=暴擊
+c2e775d627	Gearsetter/GameData/GameDataHolder.cs	154	translate	P1	DH		直擊	wrapped at use: Gearsetter/Windows/EquipmentBrowserWindow.cs:154 Addon:3240:0 Direct Hit Rate=直擊
+f420d03fe9	Gearsetter/GameData/GameDataHolder.cs	155	translate	P1	Det		信念	wrapped at use: Gearsetter/Windows/EquipmentBrowserWindow.cs:154 BaseParam:44:1 Determination=信念
+44b2fc9d0c	Gearsetter/GameData/GameDataHolder.cs	156	translate	P1	SkS		技能速度	wrapped at use: Gearsetter/Windows/EquipmentBrowserWindow.cs:154 BaseParam:45:1 Skill Speed=技能速度
+c4f4a61c0d	Gearsetter/GameData/GameDataHolder.cs	157	translate	P1	SpS		詠唱速度	wrapped at use: Gearsetter/Windows/EquipmentBrowserWindow.cs:154 BaseParam:46:1 Spell Speed=詠唱速度
+3b1a11be45	Gearsetter/GameData/GameDataHolder.cs	158	translate	P1	Tenacity	Tenacity=堅韌#Addon:3245:0	堅韌	wrapped at use: Gearsetter/Windows/EquipmentBrowserWindow.cs:154
 3883212f41	Gearsetter/GameData/GameDataHolder.cs	160	preserve	-	CP			Addon:1004:0 CP=CP
-0ec279b8b9	Gearsetter/GameData/GameDataHolder.cs	161	translate	P1	CMS		作業精度	BaseParam:70:1 Craftsmanship=作業精度
-e3712ea23d	Gearsetter/GameData/GameDataHolder.cs	162	translate	P1	Control	Control=加工精度#Addon:275:0	加工精度	
+0ec279b8b9	Gearsetter/GameData/GameDataHolder.cs	161	translate	P1	CMS		作業精度	wrapped at use: Gearsetter/Windows/EquipmentBrowserWindow.cs:154 BaseParam:70:1 Craftsmanship=作業精度
+e3712ea23d	Gearsetter/GameData/GameDataHolder.cs	162	translate	P1	Control	Control=加工精度#Addon:275:0	加工精度	wrapped at use: Gearsetter/Windows/EquipmentBrowserWindow.cs:154
 440a8efd06	Gearsetter/GameData/GameDataHolder.cs	164	preserve	-	GP			Addon:1003:0 GP=GP
-d18aebe9cf	Gearsetter/GameData/GameDataHolder.cs	165	translate	P1	Gathering	Gathering=獲得力#Addon:277:0	獲得力	
-e30e2020fc	Gearsetter/GameData/GameDataHolder.cs	166	translate	P1	Perception	Perception=鑑別力#Addon:278:0	鑑別力	
+d18aebe9cf	Gearsetter/GameData/GameDataHolder.cs	165	translate	P1	Gathering	Gathering=獲得力#Addon:277:0	獲得力	wrapped at use: Gearsetter/Windows/EquipmentBrowserWindow.cs:154
+e30e2020fc	Gearsetter/GameData/GameDataHolder.cs	166	translate	P1	Perception	Perception=鑑別力#Addon:278:0	鑑別力	wrapped at use: Gearsetter/Windows/EquipmentBrowserWindow.cs:154
 1d35e9c321	Gearsetter/Gearsetter.json	4	hardcoded	P0	Find gear upgrades		尋找裝備升級	
 e9375caf65	Gearsetter/Gearsetter.json	5	hardcoded	P0	Browse through all gear pieces available for each class/job and show possible upgrades	Class/Job=職業#Addon:294:0	瀏覽各職業可用的所有裝備並顯示可升級的裝備	
 6c9a9e731e	Gearsetter/GearsetterPlugin.cs	28	preserve	-	ReSharper			
