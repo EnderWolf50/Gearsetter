@@ -1,0 +1,213 @@
+id	file	line	state	priority	en	terms	zh	note
+9cbd348d7c	Gearsetter.DataProcessor/LootProcessor.cs	10	parser	-	(.*) Coffer \\(IL (\\d+)\\)			
+5d99f3fe83	Gearsetter.DataProcessor/LootProcessor.cs	10	parser	-	en-US			
+2537cf6da2	Gearsetter.DataProcessor/LootProcessor.cs	13	parser	-	Required level: (\\d+)			
+546376f8e7	Gearsetter.DataProcessor/LootProcessor.cs	13	parser	-	en-US			
+0192e08560	Gearsetter.DataProcessor/LootProcessor.cs	24	preserve	-	C:/Program Files (x86)/steam/steamapps/common/FINAL FANTASY XIV Online/game/sqpack			unshipped tooling/test project
+b727593690	Gearsetter.DataProcessor/LootProcessor.cs	34	parser	-	 (IL 415)			
+9a0a72d031	Gearsetter.DataProcessor/LootProcessor.cs	35	parser	-	Dwarven Mythril			
+3ec0a07265	Gearsetter.DataProcessor/LootProcessor.cs	35	parser	-	High Mythril			
+4ee754a943	Gearsetter.DataProcessor/LootProcessor.cs	38	parser	-	 (IL 			
+f6d3fc6a65	Gearsetter.DataProcessor/LootProcessor.cs	40	parser	-	 (IL 			
+bae64b1852	Gearsetter.DataProcessor/LootProcessor.cs	44	preserve	-	Level 70 Weapon Coffer			unshipped tooling/test project
+797f3313f5	Gearsetter.DataProcessor/LootProcessor.cs	44	preserve	-	Level 50 Weapon Coffer (IL 70)			unshipped tooling/test project
+d317834de6	Gearsetter.DataProcessor/LootProcessor.cs	45	preserve	-	Level 90 Weapon Coffer			unshipped tooling/test project
+04ed02f2a4	Gearsetter.DataProcessor/LootProcessor.cs	45	preserve	-	Level 50 Weapon Coffer (IL 90)			unshipped tooling/test project
+3aabe80f73	Gearsetter.DataProcessor/LootProcessor.cs	46	preserve	-	Level 110 Weapon Coffer			unshipped tooling/test project
+6003e83cc7	Gearsetter.DataProcessor/LootProcessor.cs	46	preserve	-	Level 50 Weapon Coffer (IL 110)			unshipped tooling/test project
+b37de594cf	Gearsetter.DataProcessor/LootProcessor.cs	52	preserve	-	../../../Gearsetter/lootSources.json			
+5644f7810e	Gearsetter.DataProcessor/LootProcessor.cs	79	preserve	-	itemSources.json			
+4bb55308fa	Gearsetter.DataProcessor/LootProcessor.cs	80	parser	-	 Sack			
+188073f6d2	Gearsetter.DataProcessor/LootProcessor.cs	80	parser	-	 Map			
+21a9f46ee8	Gearsetter.DataProcessor/LootProcessor.cs	84	parser	-	 Card			
+7400eaa9b4	Gearsetter.DataProcessor/LootProcessor.cs	84	parser	-	 Shard			
+4c70b3d560	Gearsetter.DataProcessor/LootProcessor.cs	84	parser	-	 Crystal			
+0108613bda	Gearsetter.DataProcessor/LootProcessor.cs	85	parser	-	 Cluster			
+1a1a3913df	Gearsetter.DataProcessor/LootProcessor.cs	85	parser	-	 Materia 			
+984d6fe171	Gearsetter.DataProcessor/LootProcessor.cs	85	parser	-	 Potion			
+d5c3a63526	Gearsetter.DataProcessor/LootProcessor.cs	86	parser	-	Fantasia			
+db91099909	Gearsetter.DataProcessor/LootProcessor.cs	86	parser	-	 Barding			
+21dcb767d1	Gearsetter.DataProcessor/LootProcessor.cs	86	parser	-	 Corsage			
+92b872a514	Gearsetter.DataProcessor/LootProcessor.cs	88	preserve	-	Skipping {0}			unshipped tooling/test project
+a6db02658d	Gearsetter.DataProcessor/LootProcessor.cs	94	preserve	-	Item not found: {0}			unshipped tooling/test project
+7518c54fdb	Gearsetter.DataProcessor/LootProcessor.cs	108	preserve	-	No sources: {0} ({1}); expected {2}			unshipped tooling/test project
+d27a575dd6	Gearsetter.DataProcessor/LootProcessor.cs	108	preserve	-	, 			
+d7e7b662f6	Gearsetter.DataProcessor/LootProcessor.cs	114	parser	-	 (IL 			
+1586fe54dd	Gearsetter.DataProcessor/LootProcessor.cs	126	preserve	-	Sardine			unshipped tooling/test project
+ec9e798490	Gearsetter.DataProcessor/LootProcessor.cs	126	preserve	-	Gentlemage's			unshipped tooling/test project
+3b995fb306	Gearsetter.DataProcessor/LootProcessor.cs	126	preserve	-	Blue-eyes			unshipped tooling/test project
+e8c680a273	Gearsetter.DataProcessor/LootProcessor.cs	126	preserve	-	Shinryu's			unshipped tooling/test project
+8e33b95408	Gearsetter.DataProcessor/LootProcessor.cs	126	preserve	-	Tsukuyomi's			unshipped tooling/test project
+a8dbe7a446	Gearsetter.DataProcessor/LootProcessor.cs	126	preserve	-	Suzaku's			unshipped tooling/test project
+5bad820292	Gearsetter.DataProcessor/LootProcessor.cs	126	preserve	-	Seiryu's			unshipped tooling/test project
+8bd7f5984c	Gearsetter.DataProcessor/LootProcessor.cs	126	preserve	-	Byakko's			unshipped tooling/test project
+4b66362408	Gearsetter.DataProcessor/LootProcessor.cs	127	preserve	-	Susano's			unshipped tooling/test project
+c453c059cf	Gearsetter.DataProcessor/LootProcessor.cs	127	preserve	-	Kinna			unshipped tooling/test project
+a13e92b3b8	Gearsetter.DataProcessor/LootProcessor.cs	135	preserve	-	Couldn't parse coffer: {itemName}			unshipped tooling/test project
+f5d909d429	Gearsetter.DataProcessor/LootProcessor.cs	143	preserve	-	Couldn't parse required level: {0}			unshipped tooling/test project
+2b8a0f2b70	Gearsetter.DataProcessor/LootProcessor.cs	156	preserve	-	Artifact Gear: {0} ({1}) @ {2}			unshipped tooling/test project
+bcdf75ae17	Gearsetter.DataProcessor/LootProcessor.cs	166	preserve	-	  {0}			
+0f6144ad31	Gearsetter.DataProcessor/LootProcessor.cs	179	parser	-	 {0}			
+a3116e349e	Gearsetter.DataProcessor/LootProcessor.cs	211	preserve	-	Set: {0}, Type: {1}, Item Level: {2}			unshipped tooling/test project
+2b49796e00	Gearsetter.DataProcessor/LootProcessor.cs	217	preserve	-	Coffer: {0} ({1})			unshipped tooling/test project
+0a5aa2bbc8	Gearsetter.DataProcessor/Mappings.cs	9	preserve	-	Weapon			unshipped tooling/test project
+5b93ce3259	Gearsetter.DataProcessor/Mappings.cs	10	preserve	-	Head Gear			unshipped tooling/test project
+bcae324333	Gearsetter.DataProcessor/Mappings.cs	11	preserve	-	Chest Gear			unshipped tooling/test project
+da5b1c9249	Gearsetter.DataProcessor/Mappings.cs	12	preserve	-	Hand Gear			unshipped tooling/test project
+b0f9cad02f	Gearsetter.DataProcessor/Mappings.cs	13	preserve	-	Leg Gear			unshipped tooling/test project
+36b471b3b5	Gearsetter.DataProcessor/Mappings.cs	14	preserve	-	Foot Gear			unshipped tooling/test project
+b9844d946a	Gearsetter.DataProcessor/Mappings.cs	15	preserve	-	Earring			unshipped tooling/test project
+56f9a68917	Gearsetter.DataProcessor/Mappings.cs	16	preserve	-	Necklace			unshipped tooling/test project
+8a10ff8abd	Gearsetter.DataProcessor/Mappings.cs	17	preserve	-	Bracelet			unshipped tooling/test project
+56e8fd22e9	Gearsetter.DataProcessor/Mappings.cs	18	preserve	-	Ring			unshipped tooling/test project
+e35ace89f7	Gearsetter.DataProcessor/Mappings.cs	23	preserve	-	Genji Kabuto			unshipped tooling/test project
+a821d5f580	Gearsetter.DataProcessor/Mappings.cs	23	preserve	-	Genji Head Gear			unshipped tooling/test project
+bfc72f46b2	Gearsetter.DataProcessor/Mappings.cs	24	preserve	-	Genji Armor			unshipped tooling/test project
+f18057d3c2	Gearsetter.DataProcessor/Mappings.cs	24	preserve	-	Genji Chest Gear			unshipped tooling/test project
+0522131a9c	Gearsetter.DataProcessor/Mappings.cs	25	preserve	-	Genji Kote			unshipped tooling/test project
+712b7b74c6	Gearsetter.DataProcessor/Mappings.cs	25	preserve	-	Genji Hand Gear			unshipped tooling/test project
+373366435c	Gearsetter.DataProcessor/Mappings.cs	26	preserve	-	Genji Tsutsu-hakama			unshipped tooling/test project
+29962075cf	Gearsetter.DataProcessor/Mappings.cs	26	preserve	-	Genji Leg Gear			unshipped tooling/test project
+2e538dc8f3	Gearsetter.DataProcessor/Mappings.cs	27	preserve	-	Genji Sune-ate			unshipped tooling/test project
+c8f95f6a1c	Gearsetter.DataProcessor/Mappings.cs	27	preserve	-	Genji Foot Gear			unshipped tooling/test project
+75842fb4bf	Gearsetter.DataProcessor/Mappings.cs	32	preserve	-	Inferno			unshipped tooling/test project
+2a60f2d888	Gearsetter.DataProcessor/Mappings.cs	32	preserve	-	Ifrit's			unshipped tooling/test project
+dc68601130	Gearsetter.DataProcessor/Mappings.cs	33	preserve	-	Vortex			unshipped tooling/test project
+1f57e9518a	Gearsetter.DataProcessor/Mappings.cs	33	preserve	-	Garuda's			unshipped tooling/test project
+57a4719183	Gearsetter.DataProcessor/Mappings.cs	34	preserve	-	Tidal			unshipped tooling/test project
+541669256c	Gearsetter.DataProcessor/Mappings.cs	34	preserve	-	Wave			unshipped tooling/test project
+0c3f10f90a	Gearsetter.DataProcessor/Mappings.cs	35	preserve	-	Titania			unshipped tooling/test project
+3cf87ba4e6	Gearsetter.DataProcessor/Mappings.cs	35	preserve	-	The King's			unshipped tooling/test project
+01f6109d71	Gearsetter.DataProcessor/Mappings.cs	37	preserve	-	Hades			unshipped tooling/test project
+8dfb1afa70	Gearsetter.DataProcessor/Mappings.cs	39	preserve	-	Misos			unshipped tooling/test project
+bd5c48d19a	Gearsetter.DataProcessor/Mappings.cs	39	preserve	-	Eulabeia			unshipped tooling/test project
+390ef7f119	Gearsetter.DataProcessor/Mappings.cs	39	preserve	-	Thumosis			unshipped tooling/test project
+63bd1aa1f6	Gearsetter.DataProcessor/Mappings.cs	39	preserve	-	Eleos			unshipped tooling/test project
+0c948cb65e	Gearsetter.DataProcessor/Mappings.cs	39	preserve	-	Odune			unshipped tooling/test project
+0f6b7fc8ad	Gearsetter.DataProcessor/Mappings.cs	39	preserve	-	Menis			unshipped tooling/test project
+41bbc018ee	Gearsetter.DataProcessor/Mappings.cs	39	preserve	-	Zelos			unshipped tooling/test project
+b7a6e356eb	Gearsetter.DataProcessor/Mappings.cs	39	preserve	-	Aischune			unshipped tooling/test project
+1a09e46092	Gearsetter.DataProcessor/Mappings.cs	39	preserve	-	Phthonos			unshipped tooling/test project
+d359227d59	Gearsetter.DataProcessor/Mappings.cs	39	preserve	-	Deima			unshipped tooling/test project
+bc12bcfcb2	Gearsetter.DataProcessor/Mappings.cs	40	preserve	-	Ekplexis			unshipped tooling/test project
+1b6db01f68	Gearsetter.DataProcessor/Mappings.cs	40	preserve	-	Zelotupia			unshipped tooling/test project
+802f43b947	Gearsetter.DataProcessor/Mappings.cs	40	preserve	-	Oknos			unshipped tooling/test project
+a0162dabb2	Gearsetter.DataProcessor/Mappings.cs	40	preserve	-	Epikairekakia			unshipped tooling/test project
+3d239eb3c1	Gearsetter.DataProcessor/Mappings.cs	40	preserve	-	Agonia			unshipped tooling/test project
+10b9dae353	Gearsetter.DataProcessor/Mappings.cs	40	preserve	-	Kelesis			unshipped tooling/test project
+31aee6d4dc	Gearsetter.DataProcessor/Mappings.cs	40	preserve	-	Enochlesis			unshipped tooling/test project
+82042ace29	Gearsetter.DataProcessor/Mappings.cs	40	preserve	-	Himeros			unshipped tooling/test project
+1a0e3fca07	Gearsetter.DataProcessor/Mappings.cs	43	preserve	-	Level 50			unshipped tooling/test project
+87b439f866	Gearsetter.DataProcessor/Mappings.cs	43	preserve	-	Giantsgall			unshipped tooling/test project
+f36b949049	Gearsetter.DataProcessor/Mappings.cs	43	preserve	-	Medica Thavnaria			unshipped tooling/test project
+58aef76e7a	Gearsetter.DataProcessor/Mappings.cs	44	preserve	-	White Oak			unshipped tooling/test project
+ba2028badf	Gearsetter.DataProcessor/Mappings.cs	44	preserve	-	Deepgold			unshipped tooling/test project
+2f467403d3	Gearsetter.DataProcessor/Mappings.cs	44	preserve	-	Smilodonskin			unshipped tooling/test project
+7fa1dd22f9	Gearsetter.DataProcessor/Mappings.cs	44	preserve	-	Hematite			unshipped tooling/test project
+e2a8167e2a	Gearsetter.DataProcessor/Mappings.cs	44	preserve	-	Islewolf			unshipped tooling/test project
+acba61273d	Gearsetter.DataProcessor/Mappings.cs	45	preserve	-	Horse Chestnut			unshipped tooling/test project
+e8e6cbbe27	Gearsetter.DataProcessor/Mappings.cs	45	preserve	-	High Durium			unshipped tooling/test project
+f1b80e260c	Gearsetter.DataProcessor/Mappings.cs	45	preserve	-	Gajaskin			unshipped tooling/test project
+33c735a603	Gearsetter.DataProcessor/Mappings.cs	45	preserve	-	Darkhempen			unshipped tooling/test project
+c94bfdca69	Gearsetter.DataProcessor/Mappings.cs	45	preserve	-	Ametrine			unshipped tooling/test project
+3eaa868250	Gearsetter.DataProcessor/Mappings.cs	46	preserve	-	Mountain Chromite			unshipped tooling/test project
+8437c87d0a	Gearsetter.DataProcessor/Mappings.cs	46	preserve	-	Loboskin			unshipped tooling/test project
+0cab44206f	Gearsetter.DataProcessor/Mappings.cs	46	preserve	-	Snow Cotton			unshipped tooling/test project
+512ae051a8	Gearsetter.DataProcessor/Mappings.cs	46	preserve	-	Ginseng			unshipped tooling/test project
+fa613104ca	Gearsetter.DataProcessor/Mappings.cs	46	preserve	-	Lar			unshipped tooling/test project
+4256513846	Gearsetter.DataProcessor/Mappings.cs	47	preserve	-	Queen Eternal			unshipped tooling/test project
+ded4e2a1f1	Gearsetter.DataProcessor/Mappings.cs	47	preserve	-	Eternal			unshipped tooling/test project
+da1cfcc702	Gearsetter.DataSources.GoogleDrive/SheetExporter.cs	11	preserve	-	1hEj9KCDv0TT1NiGJ0S7afS4hfGMPb6tetqXQetYETUE			
+c9e3c3918d	Gearsetter.DataSources.GoogleDrive/SheetExporter.cs	17	preserve	-	api_credentials.json			
+438197ee5e	Gearsetter.DataSources.GoogleDrive/SheetExporter.cs	19	preserve	-	Credentials: {0}			unshipped tooling/test project
+988ea4c510	Gearsetter.DataSources.GoogleDrive/SheetExporter.cs	23	preserve	-	Gearsetter			
+9c87f5b920	Gearsetter.DataSources.GoogleDrive/SheetExporter.cs	42	preserve	-	Root: {0}			unshipped tooling/test project
+45edf8dc86	Gearsetter.DataSources.GoogleDrive/SheetExporter.cs	44	preserve	-	Sheet: {0}			unshipped tooling/test project
+ab87fc046d	Gearsetter.DataSources.GoogleDrive/SheetExporter.cs	53	parser	-	Loot			
+e2f24c4078	Gearsetter.DataSources.GoogleDrive/SheetExporter.cs	74	preserve	-	../../../../Gearsetter.DataProcessor/itemSources.json			
+904ce0faa7	Gearsetter.IpcTest/GearsetterIpcTestPlugin.cs	23	preserve	-	/recommendedgear			
+5c27147998	Gearsetter.IpcTest/GearsetterIpcTestPlugin.cs	31	preserve	-	Gearsetter.GetRecommendationsForGearset			
+07d682cad9	Gearsetter.IpcTest/GearsetterIpcTestPlugin.cs	33	preserve	-	No recommendations for gearset #{0}.			unshipped tooling/test project
+cc89af7355	Gearsetter.IpcTest/GearsetterIpcTestPlugin.cs	38	preserve	-	Recommendation: Equip item {0} from {1} (slot {2}) as {3}			unshipped tooling/test project
+4b23fbef97	Gearsetter.IpcTest/GearsetterIpcTestPlugin.cs	45	preserve	-	/recommendedgear			
+6c4800356c	Gearsetter.Test/ItemSortingTest.cs	15	preserve	-	C:/Program Files (x86)/steam/steamapps/common/FINAL FANTASY XIV Online/game/sqpack			unshipped tooling/test project
+3ea4283830	Gearsetter/AssemblyInfo.cs	3	preserve	-	Gearsetter.Test			
+3487697d8f	Gearsetter/External/GearsetterIpc.cs	14	preserve	-	Gearsetter.GetRecommendationsForGearset			
+d700ce26ab	Gearsetter/External/GearsetterIpc.cs	45	log	-	{0} is null			
+485918f339	Gearsetter/External/GearsetterIpc.cs	49	log	-	Gearset {0} is null			
+b0a86caca4	Gearsetter/External/GearsetterIpc.cs	52	log	-	Gearset {0} does not exist			
+37ba7e623d	Gearsetter/External/GearsetterIpc.cs	54	log	-	Checking for gearset upgrades for gearset {0}.			
+c2b1bee28f	Gearsetter/GameData/EEquipSlotCategory.cs	5	preserve	-	Performance			SuppressMessage attribute
+b4611461d4	Gearsetter/GameData/EEquipSlotCategory.cs	5	preserve	-	CA1028			SuppressMessage attribute
+4bedfe7454	Gearsetter/GameData/EEquipSlotCategory.cs	5	preserve	-	uint in Lumina			SuppressMessage attribute
+dce112524c	Gearsetter/GameData/EEquipSlotCategory.cs	6	preserve	-	Design			SuppressMessage attribute
+851bfd6245	Gearsetter/GameData/EEquipSlotCategory.cs	6	preserve	-	CA1027			SuppressMessage attribute
+2228e622c8	Gearsetter/GameData/EEquipSlotCategory.cs	6	preserve	-	Not Flags			SuppressMessage attribute
+0d44c5019d	Gearsetter/GameData/GameDataHolder.cs	31	preserve	-	Gearsetter.LootSources			
+c8ab50b757	Gearsetter/GameData/GameDataHolder.cs	153	translate	P1	Crit		暴擊	BaseParam:27 / Addon:3241:0 Critical Hit=暴擊
+c2e775d627	Gearsetter/GameData/GameDataHolder.cs	154	translate	P1	DH		直擊	Addon:3240:0 Direct Hit Rate=直擊
+f420d03fe9	Gearsetter/GameData/GameDataHolder.cs	155	translate	P1	Det		信念	BaseParam:44:1 Determination=信念
+44b2fc9d0c	Gearsetter/GameData/GameDataHolder.cs	156	translate	P1	SkS		技能速度	BaseParam:45:1 Skill Speed=技能速度
+c4f4a61c0d	Gearsetter/GameData/GameDataHolder.cs	157	translate	P1	SpS		詠唱速度	BaseParam:46:1 Spell Speed=詠唱速度
+3b1a11be45	Gearsetter/GameData/GameDataHolder.cs	158	translate	P1	Tenacity	Tenacity=堅韌#Addon:3245:0	堅韌	
+3883212f41	Gearsetter/GameData/GameDataHolder.cs	160	preserve	-	CP			Addon:1004:0 CP=CP
+0ec279b8b9	Gearsetter/GameData/GameDataHolder.cs	161	translate	P1	CMS		作業精度	BaseParam:70:1 Craftsmanship=作業精度
+e3712ea23d	Gearsetter/GameData/GameDataHolder.cs	162	translate	P1	Control	Control=加工精度#Addon:275:0	加工精度	
+440a8efd06	Gearsetter/GameData/GameDataHolder.cs	164	preserve	-	GP			Addon:1003:0 GP=GP
+d18aebe9cf	Gearsetter/GameData/GameDataHolder.cs	165	translate	P1	Gathering	Gathering=獲得力#Addon:277:0	獲得力	
+e30e2020fc	Gearsetter/GameData/GameDataHolder.cs	166	translate	P1	Perception	Perception=鑑別力#Addon:278:0	鑑別力	
+1d35e9c321	Gearsetter/Gearsetter.json	4	hardcoded	P0	Find gear upgrades		尋找裝備升級	
+e9375caf65	Gearsetter/Gearsetter.json	5	hardcoded	P0	Browse through all gear pieces available for each class/job and show possible upgrades	Class/Job=職業#Addon:294:0	瀏覽各職業可用的所有裝備並顯示可升級的裝備	
+6c9a9e731e	Gearsetter/GearsetterPlugin.cs	28	preserve	-	ReSharper			
+0b41fae507	Gearsetter/GearsetterPlugin.cs	28	preserve	-	UnusedType.Global			
+41512d9379	Gearsetter/GearsetterPlugin.cs	76	preserve	-	/gup			
+816e0f8f07	Gearsetter/GearsetterPlugin.cs	78	translate	P0	Show possible gear upgrades for all gearsets		顯示所有套裝可用的裝備升級	
+cbe85ce5cd	Gearsetter/GearsetterPlugin.cs	80	preserve	-	/gbrowser			
+697be260e2	Gearsetter/GearsetterPlugin.cs	82	translate	P0	Toggle the equipment browser window		切換裝備瀏覽器視窗	
+c7eb1fb9c4	Gearsetter/GearsetterPlugin.cs	115	log	-	Could not show upgrades when entering Grand Company area.			
+cad4e8b950	Gearsetter/GearsetterPlugin.cs	142	translate	P0	Checking only gearsets for your current class/job...	Current Class/Job=目前的職業#Addon:15073:0	僅檢查目前的職業的套裝...	
+468fa710b6	Gearsetter/GearsetterPlugin.cs	159	log	-	Preparing gearsets took {0}			
+36c7399e1b	Gearsetter/GearsetterPlugin.cs	169	translate	P0	All your gearsets are OK.		你的所有套裝都沒問題。	
+be7f33298b	Gearsetter/GearsetterPlugin.cs	171	log	-	Evaluating gearsets took {0}			
+3ac6140635	Gearsetter/GearsetterPlugin.cs	179	parser	-	Eureka			
+7a158aea1d	Gearsetter/GearsetterPlugin.cs	180	parser	-	Bozja			
+61c737fe09	Gearsetter/GearsetterPlugin.cs	206	translate	P0	Main Hand	Main Hand=主手#Addon:738:0	主手	
+8ed7438af4	Gearsetter/GearsetterPlugin.cs	210	translate	P0	Head	Head=頭部#Addon:740:0	頭部	
+e2921e6bdc	Gearsetter/GearsetterPlugin.cs	211	translate	P0	Body	Body=身體#Addon:741:0	身體	
+684ead08ac	Gearsetter/GearsetterPlugin.cs	212	translate	P0	Hands	Hands=手臂#Addon:742:0	手臂	
+cc54082fd5	Gearsetter/GearsetterPlugin.cs	213	translate	P0	Legs	Legs=腿部#Addon:744:0	腿部	
+c2789a7395	Gearsetter/GearsetterPlugin.cs	214	translate	P0	Feet	Feet=腳部#Addon:745:0	腳部	
+81835aed9f	Gearsetter/GearsetterPlugin.cs	216	translate	P0	Ears	Ears=耳部#Addon:746:0	耳部	
+4f905ab83b	Gearsetter/GearsetterPlugin.cs	217	translate	P0	Neck	Neck=頸部#Addon:747:0	頸部	
+f467fa85d8	Gearsetter/GearsetterPlugin.cs	218	translate	P0	Wrists	Wrists=腕部#Addon:748:0	腕部	
+39152e8571	Gearsetter/GearsetterPlugin.cs	220	translate	P0	Rings	Rings=戒指#Addon:1384:0	戒指	
+262bd818e9	Gearsetter/GearsetterPlugin.cs	241	translate	P0	Gearset 		套裝 	Addon:756:0 Gear Set=套裝
+70194b758e	Gearsetter/GearsetterPlugin.cs	244	preserve	-	#{0}: 			
+140d056b5c	Gearsetter/GearsetterPlugin.cs	248	translate	P0	 at {0}		 等級 {0}	
+e85564822e	Gearsetter/GearsetterPlugin.cs	248	preserve	-				
+cfb7c5e9d8	Gearsetter/GearsetterPlugin.cs	252	preserve	-	  - 			
+c555f95644	Gearsetter/GearsetterPlugin.cs	281	log	-	Unable to find item to determine equip slot category			
+0d91672d68	Gearsetter/GearsetterPlugin.cs	334	preserve	-	{0}: 			
+6e05f4b1b5	Gearsetter/GearsetterPlugin.cs	357	translate	P0	Off Hand	Off Hand=副手#Addon:739:0	副手	
+6d239fa34e	Gearsetter/GearsetterPlugin.cs	438	preserve	-	/gbrowser			
+5bbcd81a5b	Gearsetter/GearsetterPlugin.cs	439	preserve	-	/gup			
+c20928f676	Gearsetter/Windows/ConfigWindow.cs	13	translate	P0	Gearsetter - Config		Gearsetter - 設定	
+b43013ad11	Gearsetter/Windows/ConfigWindow.cs	22	translate	P1	Show recommendations when entering Grand Company area	Grand Company=大國防聯軍#ContentType:11:0	進入大國防聯軍區域時顯示推薦裝備	
+49a3a180a2	Gearsetter/Windows/EquipmentBrowserWindow.cs	49	translate	P0	Equipment Browser	Equipment=裝備#Addon:11333:0	裝備瀏覽器	
+925298f97f	Gearsetter/Windows/EquipmentBrowserWindow.cs	98	translate	P1	Class/Job	Class/Job=職業#Addon:294:0	職業	
+9072eb6c49	Gearsetter/Windows/EquipmentBrowserWindow.cs	114	translate	P1	Category	Category=分類#Addon:9075:0	分類	
+b56b65419a	Gearsetter/Windows/EquipmentBrowserWindow.cs	121	translate	P1	Only show items matching your level		僅顯示符合目前等級的裝備	
+4898886cbf	Gearsetter/Windows/EquipmentBrowserWindow.cs	123	translate	P1	Only show owned items		僅顯示擁有的裝備	
+6003eb0ada	Gearsetter/Windows/EquipmentBrowserWindow.cs	125	translate	P1	Hide normal quality items		隱藏普通品質裝備	
+4be1aa6c07	Gearsetter/Windows/EquipmentBrowserWindow.cs	145	internal-id	-	ItemList			
+5060883db5	Gearsetter/Windows/EquipmentBrowserWindow.cs	148	translate	P1	Name		名稱	
+bbc413fb5e	Gearsetter/Windows/EquipmentBrowserWindow.cs	149	internal-id	-				
+5bde743457	Gearsetter/Windows/EquipmentBrowserWindow.cs	150	translate	P1	Level		等級	
+3978fdc093	Gearsetter/Windows/EquipmentBrowserWindow.cs	152	translate	P1	Damage	Damage=傷害#Addon:267:0	傷害	
+a767f8e02f	Gearsetter/Windows/EquipmentBrowserWindow.cs	205	preserve	-	 {0}			
+bb8a3f0f0a	Gearsetter/Windows/EquipmentBrowserWindow.cs	208	preserve	-	    {0}			
+22e3400ccc	Gearsetter/Windows/EquipmentBrowserWindow.cs	208	preserve	-				
+c131692cd2	Gearsetter/Windows/EquipmentBrowserWindow.cs	255	preserve	-	{0} ({1})			
+49702a73ab	Gearsetter/Windows/EquipmentBrowserWindow.cs	270	preserve	-	-			
+e3ca346a57	Gearsetter/Windows/EquipmentBrowserWindow.cs	272	preserve	-	{0}			
+80f38bc44f	Gearsetter/Windows/EquipmentBrowserWindow.cs	274	preserve	-	{0} +{1}			

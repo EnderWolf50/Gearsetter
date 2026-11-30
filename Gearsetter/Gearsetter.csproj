@@ -16,6 +16,8 @@
       <EmbeddedResource Include="lootSources.json">
           <LogicalName>Gearsetter.LootSources</LogicalName>
       </EmbeddedResource>
+      <None Remove="Localization\zh-TW.json" />
+      <EmbeddedResource Include="Localization\zh-TW.json" />
     </ItemGroup>
 
     <ItemGroup>

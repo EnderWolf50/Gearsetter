@@ -50,6 +50,7 @@ public sealed class GearsetterPlugin : IDalamudPlugin
         ArgumentNullException.ThrowIfNull(dataManager);
 
         _pluginInterface = pluginInterface;
+        Loc.Init(_pluginInterface);
         _commandManager = commandManager;
         _chatGui = chatGui;
         _dataManager = dataManager;
@@ -74,11 +75,11 @@ public sealed class GearsetterPlugin : IDalamudPlugin
 
         _commandManager.AddHandler("/gup", new CommandInfo(ShowUpgrades)
         {
-            HelpMessage = "Show possible gear upgrades for all gearsets"
+            HelpMessage = Loc.T("Show possible gear upgrades for all gearsets")
         });
         _commandManager.AddHandler("/gbrowser", new CommandInfo(ToggleEquipmentBrowser)
         {
-            HelpMessage = "Toggle the equipment browser window"
+            HelpMessage = Loc.T("Toggle the equipment browser window")
         });
         _linkPayloads = Enumerable.Range(0, 100)
             .ToDictionary(x => (byte)x, x => _chatGui.AddChatLinkHandler((byte)x, ChangeGearset)).AsReadOnly();
@@ -138,7 +139,7 @@ public sealed class GearsetterPlugin : IDalamudPlugin
 
         bool onlyCurrentJob = level != null;
         if (onlyCurrentJob)
-            _chatGui.Print("Checking only gearsets for your current class/job...");
+            _chatGui.Print(Loc.T("Checking only gearsets for your current class/job..."));
 
         List<GearsetData> gearsets = new List<GearsetData>();
         for (int i = 0; i < 100; ++i)
@@ -165,7 +166,7 @@ public sealed class GearsetterPlugin : IDalamudPlugin
                 anyUpgrade |= HandleGearset(gearset, inventoryItems, level);
 
             if (!anyUpgrade)
-                _chatGui.Print("All your gearsets are OK.");
+                _chatGui.Print(Loc.T("All your gearsets are OK."));
 
             _pluginLog.Information($"Evaluating gearsets took {DateTime.Now - start}");
         });
@@ -202,21 +203,21 @@ public sealed class GearsetterPlugin : IDalamudPlugin
 
         List<List<RecommendedItemChange>> upgrades = new()
         {
-            Handle("Main Hand", [(gearset.MainHand, RaptureGearsetModule.GearsetItemIndex.MainHand)],
+            Handle(Loc.T("Main Hand"), [(gearset.MainHand, RaptureGearsetModule.GearsetItemIndex.MainHand)],
                 EEquipSlotCategory.None),
             HandleOffHand(gearset, inventoryItems, level),
 
-            Handle("Head", [(gearset.Head, RaptureGearsetModule.GearsetItemIndex.Head)], EEquipSlotCategory.Head),
-            Handle("Body", [(gearset.Body, RaptureGearsetModule.GearsetItemIndex.Body)], EEquipSlotCategory.Body),
-            Handle("Hands", [(gearset.Hands, RaptureGearsetModule.GearsetItemIndex.Hands)], EEquipSlotCategory.Hands),
-            Handle("Legs", [(gearset.Legs, RaptureGearsetModule.GearsetItemIndex.Legs)], EEquipSlotCategory.Legs),
-            Handle("Feet", [(gearset.Feet, RaptureGearsetModule.GearsetItemIndex.Feet)], EEquipSlotCategory.Feet),
+            Handle(Loc.T("Head"), [(gearset.Head, RaptureGearsetModule.GearsetItemIndex.Head)], EEquipSlotCategory.Head),
+            Handle(Loc.T("Body"), [(gearset.Body, RaptureGearsetModule.GearsetItemIndex.Body)], EEquipSlotCategory.Body),
+            Handle(Loc.T("Hands"), [(gearset.Hands, RaptureGearsetModule.GearsetItemIndex.Hands)], EEquipSlotCategory.Hands),
+            Handle(Loc.T("Legs"), [(gearset.Legs, RaptureGearsetModule.GearsetItemIndex.Legs)], EEquipSlotCategory.Legs),
+            Handle(Loc.T("Feet"), [(gearset.Feet, RaptureGearsetModule.GearsetItemIndex.Feet)], EEquipSlotCategory.Feet),
 
-            Handle("Ears", [(gearset.Ears, RaptureGearsetModule.GearsetItemIndex.Ears)], EEquipSlotCategory.Ears),
-            Handle("Neck", [(gearset.Neck, RaptureGearsetModule.GearsetItemIndex.Neck)], EEquipSlotCategory.Neck),
-            Handle("Wrists", [(gearset.Wrists, RaptureGearsetModule.GearsetItemIndex.Wrists)],
+            Handle(Loc.T("Ears"), [(gearset.Ears, RaptureGearsetModule.GearsetItemIndex.Ears)], EEquipSlotCategory.Ears),
+            Handle(Loc.T("Neck"), [(gearset.Neck, RaptureGearsetModule.GearsetItemIndex.Neck)], EEquipSlotCategory.Neck),
+            Handle(Loc.T("Wrists"), [(gearset.Wrists, RaptureGearsetModule.GearsetItemIndex.Wrists)],
                 EEquipSlotCategory.Wrists),
-            Handle("Rings",
+            Handle(Loc.T("Rings"),
                 [
                     (gearset.RingLeft, RaptureGearsetModule.GearsetItemIndex.RingLeft),
                     (gearset.RingRight, RaptureGearsetModule.GearsetItemIndex.RingRight)
@@ -237,14 +238,14 @@ public sealed class GearsetterPlugin : IDalamudPlugin
 
         _chatGui.Print(
             new SeStringBuilder()
-                .Append("Gearset ")
+                .Append(Loc.T("Gearset "))
                 .AddUiForeground(1)
                 .Add(_linkPayloads[gearset.Id])
                 .Append($"#{gearset.Id + 1}: ")
                 .Append(gearset.Name)
                 .Add(RawPayload.LinkTerminator)
                 .AddUiForegroundOff()
-                .AddText(level != null ? $" at {level}" : "")
+                .AddText(level != null ? Loc.F(" at {0}", level) : "")
                 .Build());
 
         foreach (var upgrade in upgrades)
@@ -353,7 +354,7 @@ public sealed class GearsetterPlugin : IDalamudPlugin
         if (equipSlotCategory != EEquipSlotCategory.OneHandedMainHand)
             return [];
 
-        return HandleGearsetItem("Off Hand", gearset,
+        return HandleGearsetItem(Loc.T("Off Hand"), gearset,
             [(gearset.OffHand, RaptureGearsetModule.GearsetItemIndex.OffHand)],
             inventoryItems,
             EEquipSlotCategory.Shield, level);
@@ -437,5 +438,6 @@ public sealed class GearsetterPlugin : IDalamudPlugin
         _commandManager.RemoveHandler("/gbrowser");
         _commandManager.RemoveHandler("/gup");
         _gearsetterIpc.Dispose();
+        Loc.Dispose();
     }
 }

@@ -11,8 +11,7 @@
 ## Changes
 
 - `.gitmodules`: the `LLib` submodule URL moves from `https://git.carvel.li/liza/LLib.git`, whose host no longer resolves in DNS, to the GitHub mirror `https://github.com/qstxiv/LLib.git`, which serves the pinned commit unchanged. Without it the submodule cannot be cloned and the plugin cannot be built. The pinned LLib commit and LLib's contents are unchanged.
-
-The plugin source is the upstream base unchanged. It carries no localization or behaviour changes.
+- Traditional Chinese (Taiwan) interface localization: added `Gearsetter/Loc.cs`, embedded `Gearsetter/Localization/zh-TW.json` (38 catalog entries) in `Gearsetter/Gearsetter.csproj`, recorded the string audit in `docs/zh-TW-inventory.tsv`, and wrapped player-facing UI, table header, command help, and chat strings in `Gearsetter/GearsetterPlugin.cs`, `Gearsetter/Windows/ConfigWindow.cs`, and `Gearsetter/Windows/EquipmentBrowserWindow.cs` with `Loc.T`/`Loc.F` (active only when Dalamud's `UiLanguage == "tw"`, falling back to English otherwise). Hard-coded the manifest `Punchline` and `Description` in `Gearsetter/Gearsetter.json`.
 
 ## Build and package
 
@@ -48,6 +47,7 @@ Pending in the Taiwan client:
 - `/gbrowser` opens the equipment browser with Traditional Chinese class/job and category names, and the owned-items and level filters work.
 - With "Show recommendations when entering Grand Company area" enabled, entering the player's Grand Company city prints recommendations.
 - Gearsets whose names contain `_`, `Eureka` or `Bozja` are skipped by `/gup`; this matches the player's own gearset names, so a gearset named in Chinese for those areas is not skipped. That is upstream behaviour on every client.
+- With Dalamud language set to `tw`, open `/gbrowser`, the configuration window, and run `/gup` to verify all labels, stat column headers, slot names, and chat output display in Traditional Chinese; then switch Dalamud to English and verify the windows and chat output revert to English.
 
 ## Rebase policy
 

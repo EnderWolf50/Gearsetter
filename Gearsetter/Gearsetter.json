@@ -1,8 +1,8 @@
 {
   "Name": "Gearsetter",
   "Author": "Liza Carvelli",
-  "Punchline": "Find gear upgrades",
-  "Description": "Browse through all gear pieces available for each class/job and show possible upgrades",
+  "Punchline": "尋找裝備升級",
+  "Description": "瀏覽各職業可用的所有裝備並顯示可升級的裝備",
   "RepoUrl": "https://git.carvel.li/liza/Gearsetter",
   "IconUrl": "https://plugins.carvel.li/icons/Gearsetter.png",
   "Tags": [
